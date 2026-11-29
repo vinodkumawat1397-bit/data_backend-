@@ -1,0 +1,1567 @@
+{
+  "generated_at": "2026-11-29T07:16:51.638616+00:00",
+  "dataset": {
+    "id": "a37a6fd3-b101-4f37-b3c3-ca220e43ed76",
+    "name": "Student Performance Dataset",
+    "original_filename": "student_performance.csv",
+    "file_format": "csv",
+    "row_count": 320,
+    "column_count": 11,
+    "missing_count": 0,
+    "duplicate_count": 0,
+    "memory_usage_bytes": 103459,
+    "ai_summary": null
+  },
+  "eda": {
+    "overview": {
+      "total_rows": 320,
+      "total_columns": 11,
+      "missing_values": 0,
+      "duplicate_records": 0,
+      "numerical_columns": 6,
+      "categorical_columns": 5,
+      "datetime_columns": 0,
+      "memory_usage_bytes": 103459
+    },
+    "type_distribution": [
+      {
+        "type": "Numerical",
+        "count": 6
+      },
+      {
+        "type": "Categorical",
+        "count": 5
+      },
+      {
+        "type": "Datetime",
+        "count": 0
+      }
+    ],
+    "missing_chart": [],
+    "primary_numerical_distribution": {
+      "column": "study_hours_per_week",
+      "kind": "numerical",
+      "chart_type": "histogram",
+      "values": [
+        15.4,
+        9.3,
+        17.4,
+        18.2,
+        5.2,
+        8.1,
+        14.6,
+        12.6,
+        13.9,
+        10.2,
+        18.0,
+        17.5,
+        14.3,
+        19.1,
+        16.1,
+        10.1,
+        15.7,
+        9.7,
+        18.0,
+        13.8,
+        13.2,
+        10.9,
+        19.5,
+        13.3,
+        12.1,
+        12.4,
+        16.4,
+        15.6,
+        15.9,
+        15.9,
+        23.6,
+        12.2,
+        11.7,
+        10.3,
+        16.8,
+        19.1,
+        13.5,
+        10.2,
+        10.3,
+        16.9,
+        17.3,
+        16.4,
+        11.0,
+        15.0,
+        14.5,
+        15.0,
+        17.9,
+        15.0,
+        17.1,
+        14.3,
+        15.3,
+        16.8,
+        7.4,
+        12.6,
+        11.9,
+        11.1,
+        12.8,
+        20.7,
+        10.1,
+        18.4,
+        6.4,
+        12.5,
+        14.7,
+        16.6,
+        17.2,
+        17.6,
+        12.4,
+        11.9,
+        17.9,
+        13.1,
+        8.3,
+        8.9,
+        9.9,
+        16.2,
+        14.6,
+        17.1,
+        12.1,
+        14.7,
+        16.8,
+        12.6,
+        16.1,
+        11.0,
+        12.4,
+        12.3,
+        8.6,
+        16.2,
+        11.9,
+        14.1,
+        16.2,
+        16.0,
+        17.0,
+        13.6,
+        12.1,
+        13.6,
+        6.4,
+        7.5,
+        8.0,
+        9.5,
+        15.8,
+        9.9,
+        12.3,
+        19.8,
+        12.4,
+        17.3,
+        9.8,
+        13.1,
+        9.7,
+        12.5,
+        17.8,
+        6.2,
+        16.0,
+        15.1,
+        11.3,
+        7.5,
+        14.3,
+        11.6,
+        15.0,
+        14.1,
+        21.2,
+        12.9,
+        9.4,
+        14.8,
+        15.0,
+        20.1,
+        17.8,
+        15.6,
+        20.6,
+        8.7,
+        11.1,
+        9.8,
+        12.2,
+        7.8,
+        16.9,
+        13.0,
+        7.4,
+        9.4,
+        15.4,
+        17.8,
+        23.0,
+        27.1,
+        15.9,
+        9.5,
+        4.4,
+        15.2,
+        10.3,
+        12.1,
+        11.2,
+        13.4,
+        18.8,
+        14.7,
+        13.3,
+        9.3,
+        6.5,
+        11.8,
+        13.8,
+        22.0,
+        14.6,
+        18.4,
+        11.8,
+        8.7,
+        9.7,
+        10.7,
+        23.6,
+        10.3,
+        17.8,
+        9.9,
+        18.2,
+        15.7,
+        13.3,
+        13.8,
+        11.1,
+        16.0,
+        12.0,
+        8.5,
+        8.2,
+        14.8,
+        21.1,
+        14.7,
+        13.5,
+        15.3,
+        19.9,
+        15.0,
+        12.2,
+        19.0,
+        15.9,
+        20.9,
+        14.8,
+        8.5,
+        7.8,
+        21.4,
+        21.8,
+        13.2,
+        12.3,
+        20.6,
+        9.0,
+        10.0,
+        16.9,
+        12.2,
+        14.0,
+        13.3,
+        15.5,
+        20.3,
+        14.4,
+        16.9,
+        4.8,
+        13.8,
+        10.2,
+        8.5,
+        10.0,
+        12.5,
+        18.1,
+        8.0,
+        14.1,
+        11.8,
+        12.5,
+        18.5,
+        16.4,
+        20.0,
+        13.3,
+        10.9,
+        13.0,
+        15.1,
+        14.8,
+        9.1,
+        14.4,
+        15.0,
+        25.3,
+        22.4,
+        10.2,
+        12.7,
+        7.4,
+        11.3,
+        15.4,
+        19.4,
+        10.7,
+        11.1,
+        4.3,
+        13.3,
+        9.2,
+        11.6,
+        10.1,
+        13.6,
+        6.1,
+        7.4,
+        23.6,
+        8.2,
+        9.1,
+        22.3,
+        27.1,
+        8.7,
+        12.3,
+        15.5,
+        21.8,
+        9.6,
+        12.9,
+        17.5,
+        16.0,
+        12.3,
+        13.4,
+        7.8,
+        12.9,
+        12.8,
+        15.0,
+        11.5,
+        16.1,
+        18.6,
+        14.7,
+        15.6,
+        14.2,
+        14.0,
+        10.8,
+        15.4,
+        13.6,
+        23.4,
+        21.1,
+        15.7,
+        10.6,
+        9.0,
+        19.4,
+        15.2,
+        16.2,
+        6.1,
+        18.2,
+        16.0,
+        9.0,
+        11.9,
+        15.2,
+        14.2,
+        12.7,
+        13.5,
+        12.9,
+        14.7,
+        20.6,
+        2.5,
+        12.9,
+        14.8,
+        15.3,
+        12.3,
+        6.1,
+        15.5,
+        21.8,
+        7.1,
+        17.9,
+        12.5,
+        13.7,
+        9.3,
+        12.5,
+        19.9,
+        16.6,
+        21.8,
+        19.3,
+        16.0,
+        21.8,
+        16.0,
+        17.7,
+        12.7,
+        14.3,
+        10.9,
+        18.5,
+        8.7
+      ],
+      "histogram_bins": [
+        {
+          "bin_start": 2.5,
+          "bin_end": 3.484,
+          "label": "2.5\u20133.48",
+          "count": 1
+        },
+        {
+          "bin_start": 3.484,
+          "bin_end": 4.468,
+          "label": "3.48\u20134.47",
+          "count": 2
+        },
+        {
+          "bin_start": 4.468,
+          "bin_end": 5.452,
+          "label": "4.47\u20135.45",
+          "count": 2
+        },
+        {
+          "bin_start": 5.452,
+          "bin_end": 6.436,
+          "label": "5.45\u20136.44",
+          "count": 6
+        },
+        {
+          "bin_start": 6.436,
+          "bin_end": 7.42,
+          "label": "6.44\u20137.42",
+          "count": 6
+        },
+        {
+          "bin_start": 7.42,
+          "bin_end": 8.404,
+          "label": "7.42\u20138.4",
+          "count": 11
+        },
+        {
+          "bin_start": 8.404,
+          "bin_end": 9.388,
+          "label": "8.4\u20139.39",
+          "count": 18
+        },
+        {
+          "bin_start": 9.388,
+          "bin_end": 10.372,
+          "label": "9.39\u201310.37",
+          "count": 26
+        },
+        {
+          "bin_start": 10.372,
+          "bin_end": 11.356,
+          "label": "10.37\u201311.36",
+          "count": 16
+        },
+        {
+          "bin_start": 11.356,
+          "bin_end": 12.34,
+          "label": "11.36\u201312.34",
+          "count": 26
+        },
+        {
+          "bin_start": 12.34,
+          "bin_end": 13.324,
+          "label": "12.34\u201313.32",
+          "count": 35
+        },
+        {
+          "bin_start": 13.324,
+          "bin_end": 14.308,
+          "label": "13.32\u201314.31",
+          "count": 26
+        },
+        {
+          "bin_start": 14.308,
+          "bin_end": 15.292,
+          "label": "14.31\u201315.29",
+          "count": 30
+        },
+        {
+          "bin_start": 15.292,
+          "bin_end": 16.276,
+          "label": "15.29\u201316.28",
+          "count": 35
+        },
+        {
+          "bin_start": 16.276,
+          "bin_end": 17.26,
+          "label": "16.28\u201317.26",
+          "count": 16
+        },
+        {
+          "bin_start": 17.26,
+          "bin_end": 18.244,
+          "label": "17.26\u201318.24",
+          "count": 20
+        },
+        {
+          "bin_start": 18.244,
+          "bin_end": 19.228,
+          "label": "18.24\u201319.23",
+          "count": 9
+        },
+        {
+          "bin_start": 19.228,
+          "bin_end": 20.212,
+          "label": "19.23\u201320.21",
+          "count": 9
+        },
+        {
+          "bin_start": 20.212,
+          "bin_end": 21.196,
+          "label": "20.21\u201321.2",
+          "count": 8
+        },
+        {
+          "bin_start": 21.196,
+          "bin_end": 22.18,
+          "label": "21.2\u201322.18",
+          "count": 8
+        },
+        {
+          "bin_start": 22.18,
+          "bin_end": 23.164,
+          "label": "22.18\u201323.16",
+          "count": 3
+        },
+        {
+          "bin_start": 23.164,
+          "bin_end": 24.148,
+          "label": "23.16\u201324.15",
+          "count": 4
+        },
+        {
+          "bin_start": 24.148,
+          "bin_end": 25.132,
+          "label": "24.15\u201325.13",
+          "count": 0
+        },
+        {
+          "bin_start": 25.132,
+          "bin_end": 26.116,
+          "label": "25.13\u201326.12",
+          "count": 1
+        },
+        {
+          "bin_start": 26.116,
+          "bin_end": 27.1,
+          "label": "26.12\u201327.1",
+          "count": 2
+        }
+      ],
+      "kde": {
+        "x": [
+          2.5,
+          2.748485,
+          2.99697,
+          3.245455,
+          3.493939,
+          3.742424,
+          3.990909,
+          4.239394,
+          4.487879,
+          4.736364,
+          4.984848,
+          5.233333,
+          5.481818,
+          5.730303,
+          5.978788,
+          6.227273,
+          6.475758,
+          6.724242,
+          6.972727,
+          7.221212,
+          7.469697,
+          7.718182,
+          7.966667,
+          8.215152,
+          8.463636,
+          8.712121,
+          8.960606,
+          9.209091,
+          9.457576,
+          9.706061,
+          9.954545,
+          10.20303,
+          10.451515,
+          10.7,
+          10.948485,
+          11.19697,
+          11.445455,
+          11.693939,
+          11.942424,
+          12.190909,
+          12.439394,
+          12.687879,
+          12.936364,
+          13.184848,
+          13.433333,
+          13.681818,
+          13.930303,
+          14.178788,
+          14.427273,
+          14.675758,
+          14.924242,
+          15.172727,
+          15.421212,
+          15.669697,
+          15.918182,
+          16.166667,
+          16.415152,
+          16.663636,
+          16.912121,
+          17.160606,
+          17.409091,
+          17.657576,
+          17.906061,
+          18.154545,
+          18.40303,
+          18.651515,
+          18.9,
+          19.148485,
+          19.39697,
+          19.645455,
+          19.893939,
+          20.142424,
+          20.390909,
+          20.639394,
+          20.887879,
+          21.136364,
+          21.384848,
+          21.633333,
+          21.881818,
+          22.130303,
+          22.378788,
+          22.627273,
+          22.875758,
+          23.124242,
+          23.372727,
+          23.621212,
+          23.869697,
+          24.118182,
+          24.366667,
+          24.615152,
+          24.863636,
+          25.112121,
+          25.360606,
+          25.609091,
+          25.857576,
+          26.106061,
+          26.354545,
+          26.60303,
+          26.851515,
+          27.1
+        ],
+        "y": [
+          0.002118,
+          0.002518,
+          0.00298,
+          0.003514,
+          0.004129,
+          0.004835,
+          0.005642,
+          0.006559,
+          0.007597,
+          0.008767,
+          0.010084,
+          0.011563,
+          0.013218,
+          0.015066,
+          0.01712,
+          0.019389,
+          0.021877,
+          0.024581,
+          0.027486,
+          0.030568,
+          0.033789,
+          0.037101,
+          0.040446,
+          0.043762,
+          0.046986,
+          0.050062,
+          0.052949,
+          0.055628,
+          0.058106,
+          0.060421,
+          0.062633,
+          0.064818,
+          0.067056,
+          0.069416,
+          0.071934,
+          0.074612,
+          0.077406,
+          0.080233,
+          0.082989,
+          0.085561,
+          0.087849,
+          0.089783,
+          0.09133,
+          0.092491,
+          0.093296,
+          0.093782,
+          0.093978,
+          0.093894,
+          0.093515,
+          0.092799,
+          0.091693,
+          0.090143,
+          0.088116,
+          0.085603,
+          0.082635,
+          0.07927,
+          0.075597,
+          0.071713,
+          0.067717,
+          0.063698,
+          0.059729,
+          0.055864,
+          0.052146,
+          0.048603,
+          0.045262,
+          0.042145,
+          0.039273,
+          0.036661,
+          0.034316,
+          0.032234,
+          0.030399,
+          0.028777,
+          0.027328,
+          0.026001,
+          0.024746,
+          0.023516,
+          0.022274,
+          0.020993,
+          0.019661,
+          0.018279,
+          0.016856,
+          0.015411,
+          0.013964,
+          0.01254,
+          0.011162,
+          0.009849,
+          0.008622,
+          0.007499,
+          0.006492,
+          0.005613,
+          0.004868,
+          0.004256,
+          0.003772,
+          0.003402,
+          0.003129,
+          0.002929,
+          0.002776,
+          0.002646,
+          0.002516,
+          0.002371
+        ]
+      },
+      "summary": {
+        "column": "study_hours_per_week",
+        "count": 320,
+        "missing": 0,
+        "mean": 13.916875,
+        "median": 13.8,
+        "mode": 15.0,
+        "std": 4.218339,
+        "variance": 17.794385,
+        "min": 2.5,
+        "max": 27.1,
+        "range": 24.6,
+        "q25": 11.0,
+        "q50": 13.8,
+        "q75": 16.25,
+        "iqr": 5.25,
+        "skewness": 0.263651,
+        "kurtosis": 0.11294
+      }
+    },
+    "primary_categorical_frequency": {
+      "column": "gender",
+      "kind": "categorical",
+      "chart_type": "bar",
+      "frequency_table": [
+        {
+          "category": "Female",
+          "count": 165,
+          "percentage": 51.56
+        },
+        {
+          "category": "Male",
+          "count": 155,
+          "percentage": 48.44
+        }
+      ],
+      "summary": {
+        "column": "gender",
+        "kind": "categorical",
+        "count": 320,
+        "missing": 0,
+        "unique_values": 2,
+        "most_frequent": "Female",
+        "most_frequent_count": 165,
+        "most_frequent_pct": 51.56,
+        "frequency_distribution": [
+          {
+            "value": "Female",
+            "count": 165,
+            "percentage": 51.56
+          },
+          {
+            "value": "Male",
+            "count": 155,
+            "percentage": 48.44
+          }
+        ]
+      }
+    },
+    "descriptive_statistics": {
+      "numerical": [
+        {
+          "column": "study_hours_per_week",
+          "count": 320,
+          "missing": 0,
+          "mean": 13.916875,
+          "median": 13.8,
+          "mode": 15.0,
+          "std": 4.218339,
+          "variance": 17.794385,
+          "min": 2.5,
+          "max": 27.1,
+          "range": 24.6,
+          "q25": 11.0,
+          "q50": 13.8,
+          "q75": 16.25,
+          "iqr": 5.25,
+          "skewness": 0.263651,
+          "kurtosis": 0.11294
+        },
+        {
+          "column": "attendance_pct",
+          "count": 320,
+          "missing": 0,
+          "mean": 83.5175,
+          "median": 84.3,
+          "mode": 100.0,
+          "std": 9.570141,
+          "variance": 91.587592,
+          "min": 54.4,
+          "max": 100.0,
+          "range": 45.6,
+          "q25": 77.075,
+          "q50": 84.3,
+          "q75": 89.95,
+          "iqr": 12.875,
+          "skewness": -0.285239,
+          "kurtosis": -0.341098
+        },
+        {
+          "column": "sleep_hours",
+          "count": 320,
+          "missing": 0,
+          "mean": 6.957188,
+          "median": 7.0,
+          "mode": 7.0,
+          "std": 1.100931,
+          "variance": 1.212048,
+          "min": 4.0,
+          "max": 10.0,
+          "range": 6.0,
+          "q25": 6.3,
+          "q50": 7.0,
+          "q75": 7.6,
+          "iqr": 1.3,
+          "skewness": -0.174906,
+          "kurtosis": 0.090047
+        },
+        {
+          "column": "practice_tests_taken",
+          "count": 320,
+          "missing": 0,
+          "mean": 3.496875,
+          "median": 4.0,
+          "mode": 4,
+          "std": 2.254912,
+          "variance": 5.08463,
+          "min": 0.0,
+          "max": 7.0,
+          "range": 7.0,
+          "q25": 1.0,
+          "q50": 4.0,
+          "q75": 5.0,
+          "iqr": 4.0,
+          "skewness": 0.013194,
+          "kurtosis": -1.155887
+        },
+        {
+          "column": "math_score",
+          "count": 320,
+          "missing": 0,
+          "mean": 81.817188,
+          "median": 81.3,
+          "mode": 100.0,
+          "std": 9.939998,
+          "variance": 98.803559,
+          "min": 53.4,
+          "max": 100.0,
+          "range": 46.6,
+          "q25": 75.175,
+          "q50": 81.3,
+          "q75": 89.85,
+          "iqr": 14.675,
+          "skewness": -0.049795,
+          "kurtosis": -0.588584
+        },
+        {
+          "column": "reading_score",
+          "count": 320,
+          "missing": 0,
+          "mean": 84.463125,
+          "median": 84.8,
+          "mode": 100.0,
+          "std": 8.46458,
+          "variance": 71.649106,
+          "min": 60.9,
+          "max": 100.0,
+          "range": 39.1,
+          "q25": 78.775,
+          "q50": 84.8,
+          "q75": 89.8,
+          "iqr": 11.025,
+          "skewness": -0.094092,
+          "kurtosis": -0.410521
+        }
+      ],
+      "categorical": [
+        {
+          "column": "student_id",
+          "kind": "categorical",
+          "count": 320,
+          "missing": 0,
+          "unique_values": 320,
+          "most_frequent": "STU-1000",
+          "most_frequent_count": 1,
+          "most_frequent_pct": 0.31,
+          "frequency_distribution": [
+            {
+              "value": "STU-1000",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1001",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1002",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1003",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1004",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1005",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1006",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1007",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1008",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1009",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1010",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1011",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1012",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1013",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1014",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1015",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1016",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1017",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1018",
+              "count": 1,
+              "percentage": 0.31
+            },
+            {
+              "value": "STU-1019",
+              "count": 1,
+              "percentage": 0.31
+            }
+          ]
+        },
+        {
+          "column": "gender",
+          "kind": "categorical",
+          "count": 320,
+          "missing": 0,
+          "unique_values": 2,
+          "most_frequent": "Female",
+          "most_frequent_count": 165,
+          "most_frequent_pct": 51.56,
+          "frequency_distribution": [
+            {
+              "value": "Female",
+              "count": 165,
+              "percentage": 51.56
+            },
+            {
+              "value": "Male",
+              "count": 155,
+              "percentage": 48.44
+            }
+          ]
+        },
+        {
+          "column": "parent_education",
+          "kind": "categorical",
+          "count": 320,
+          "missing": 0,
+          "unique_values": 4,
+          "most_frequent": "Bachelor",
+          "most_frequent_count": 125,
+          "most_frequent_pct": 39.06,
+          "frequency_distribution": [
+            {
+              "value": "Bachelor",
+              "count": 125,
+              "percentage": 39.06
+            },
+            {
+              "value": "High School",
+              "count": 95,
+              "percentage": 29.69
+            },
+            {
+              "value": "Master",
+              "count": 69,
+              "percentage": 21.56
+            },
+            {
+              "value": "PhD",
+              "count": 31,
+              "percentage": 9.69
+            }
+          ]
+        },
+        {
+          "column": "test_prep",
+          "kind": "categorical",
+          "count": 320,
+          "missing": 0,
+          "unique_values": 2,
+          "most_frequent": "None",
+          "most_frequent_count": 182,
+          "most_frequent_pct": 56.88,
+          "frequency_distribution": [
+            {
+              "value": "None",
+              "count": 182,
+              "percentage": 56.88
+            },
+            {
+              "value": "Completed",
+              "count": 138,
+              "percentage": 43.12
+            }
+          ]
+        },
+        {
+          "column": "passed_exam",
+          "kind": "categorical",
+          "count": 320,
+          "missing": 0,
+          "unique_values": 2,
+          "most_frequent": "Yes",
+          "most_frequent_count": 235,
+          "most_frequent_pct": 73.44,
+          "frequency_distribution": [
+            {
+              "value": "Yes",
+              "count": 235,
+              "percentage": 73.44
+            },
+            {
+              "value": "No",
+              "count": 85,
+              "percentage": 26.56
+            }
+          ]
+        }
+      ]
+    },
+    "correlation": {
+      "method": "pearson",
+      "columns": [
+        "study_hours_per_week",
+        "attendance_pct",
+        "sleep_hours",
+        "practice_tests_taken",
+        "math_score",
+        "reading_score"
+      ],
+      "matrix": [
+        [
+          1.0,
+          -0.048647,
+          -0.124396,
+          0.07073,
+          0.665949,
+          0.565769
+        ],
+        [
+          -0.048647,
+          1.0,
+          0.069033,
+          0.002574,
+          0.143382,
+          0.247871
+        ],
+        [
+          -0.124396,
+          0.069033,
+          1.0,
+          -0.031181,
+          -0.083006,
+          0.096293
+        ],
+        [
+          0.07073,
+          0.002574,
+          -0.031181,
+          1.0,
+          0.020471,
+          -0.008596
+        ],
+        [
+          0.665949,
+          0.143382,
+          -0.083006,
+          0.020471,
+          1.0,
+          0.47446
+        ],
+        [
+          0.565769,
+          0.247871,
+          0.096293,
+          -0.008596,
+          0.47446,
+          1.0
+        ]
+      ],
+      "p_value_matrix": [
+        [
+          0.0,
+          0.385763,
+          0.026067,
+          0.206991,
+          0.0,
+          0.0
+        ],
+        [
+          0.385763,
+          0.0,
+          0.218123,
+          0.963422,
+          0.010225,
+          7e-06
+        ],
+        [
+          0.026067,
+          0.218123,
+          0.0,
+          0.578392,
+          0.138447,
+          0.085467
+        ],
+        [
+          0.206991,
+          0.963422,
+          0.578392,
+          0.0,
+          0.715261,
+          0.878267
+        ],
+        [
+          0.0,
+          0.010225,
+          0.138447,
+          0.715261,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          7e-06,
+          0.085467,
+          0.878267,
+          0.0,
+          0.0
+        ]
+      ],
+      "top_pairs": [
+        {
+          "var1": "study_hours_per_week",
+          "var2": "math_score",
+          "coefficient": 0.665949,
+          "abs_coefficient": 0.6659,
+          "p_value": 0.0,
+          "sample_size": 320,
+          "significant_at_05": 1
+        },
+        {
+          "var1": "study_hours_per_week",
+          "var2": "reading_score",
+          "coefficient": 0.565769,
+          "abs_coefficient": 0.5658,
+          "p_value": 0.0,
+          "sample_size": 320,
+          "significant_at_05": 1
+        },
+        {
+          "var1": "math_score",
+          "var2": "reading_score",
+          "coefficient": 0.47446,
+          "abs_coefficient": 0.4745,
+          "p_value": 0.0,
+          "sample_size": 320,
+          "significant_at_05": 1
+        },
+        {
+          "var1": "attendance_pct",
+          "var2": "reading_score",
+          "coefficient": 0.247871,
+          "abs_coefficient": 0.2479,
+          "p_value": 7e-06,
+          "sample_size": 320,
+          "significant_at_05": 1
+        },
+        {
+          "var1": "attendance_pct",
+          "var2": "math_score",
+          "coefficient": 0.143382,
+          "abs_coefficient": 0.1434,
+          "p_value": 0.010225,
+          "sample_size": 320,
+          "significant_at_05": 1
+        },
+        {
+          "var1": "study_hours_per_week",
+          "var2": "sleep_hours",
+          "coefficient": -0.124396,
+          "abs_coefficient": 0.1244,
+          "p_value": 0.026067,
+          "sample_size": 320,
+          "significant_at_05": 1
+        },
+        {
+          "var1": "sleep_hours",
+          "var2": "reading_score",
+          "coefficient": 0.096293,
+          "abs_coefficient": 0.0963,
+          "p_value": 0.085467,
+          "sample_size": 320,
+          "significant_at_05": 0
+        },
+        {
+          "var1": "sleep_hours",
+          "var2": "math_score",
+          "coefficient": -0.083006,
+          "abs_coefficient": 0.083,
+          "p_value": 0.138447,
+          "sample_size": 320,
+          "significant_at_05": 0
+        },
+        {
+          "var1": "study_hours_per_week",
+          "var2": "practice_tests_taken",
+          "coefficient": 0.07073,
+          "abs_coefficient": 0.0707,
+          "p_value": 0.206991,
+          "sample_size": 320,
+          "significant_at_05": 0
+        },
+        {
+          "var1": "attendance_pct",
+          "var2": "sleep_hours",
+          "coefficient": 0.069033,
+          "abs_coefficient": 0.069,
+          "p_value": 0.218123,
+          "sample_size": 320,
+          "significant_at_05": 0
+        },
+        {
+          "var1": "study_hours_per_week",
+          "var2": "attendance_pct",
+          "coefficient": -0.048647,
+          "abs_coefficient": 0.0486,
+          "p_value": 0.385763,
+          "sample_size": 320,
+          "significant_at_05": 0
+        },
+        {
+          "var1": "sleep_hours",
+          "var2": "practice_tests_taken",
+          "coefficient": -0.031181,
+          "abs_coefficient": 0.0312,
+          "p_value": 0.578392,
+          "sample_size": 320,
+          "significant_at_05": 0
+        },
+        {
+          "var1": "practice_tests_taken",
+          "var2": "math_score",
+          "coefficient": 0.020471,
+          "abs_coefficient": 0.0205,
+          "p_value": 0.715261,
+          "sample_size": 320,
+          "significant_at_05": 0
+        },
+        {
+          "var1": "practice_tests_taken",
+          "var2": "reading_score",
+          "coefficient": -0.008596,
+          "abs_coefficient": 0.0086,
+          "p_value": 0.878267,
+          "sample_size": 320,
+          "significant_at_05": 0
+        },
+        {
+          "var1": "attendance_pct",
+          "var2": "practice_tests_taken",
+          "coefficient": 0.002574,
+          "abs_coefficient": 0.0026,
+          "p_value": 0.963422,
+          "sample_size": 320,
+          "significant_at_05": 0
+        }
+      ],
+      "scientific_note": "Correlation measures linear (Pearson) or monotonic (Spearman/Kendall) association only. Correlation does not imply causation; confounding variables or reverse causality may explain observed associations."
+    },
+    "potential_outliers": [
+      {
+        "column": "study_hours_per_week",
+        "outlier_count": 4,
+        "outlier_pct": 1.25
+      },
+      {
+        "column": "attendance_pct",
+        "outlier_count": 1,
+        "outlier_pct": 0.31
+      },
+      {
+        "column": "sleep_hours",
+        "outlier_count": 7,
+        "outlier_pct": 2.19
+      },
+      {
+        "column": "reading_score",
+        "outlier_count": 1,
+        "outlier_pct": 0.31
+      }
+    ],
+    "skewed_columns": [],
+    "quality_warnings": [],
+    "suggested_next_steps": [
+      "Investigate the relationship between study_hours_per_week and math_score (r = 0.665949) via Hypothesis Generation.",
+      "Run formal statistical tests or train baseline ML models with cross-validation."
+    ]
+  },
+  "cleaning_operations": [
+    {
+      "operation_type": "missing_median",
+      "columns_affected": [
+        "sleep_hours",
+        "attendance_pct"
+      ],
+      "summary": "Missing values (median) applied to sleep_hours, attendance_pct",
+      "rows_before": 323,
+      "rows_after": 323,
+      "created_at": "2026-11-29T07:16:49.190149"
+    },
+    {
+      "operation_type": "remove_duplicates",
+      "columns_affected": [
+        "ALL"
+      ],
+      "summary": "Removed 3 duplicate rows (keep=first)",
+      "rows_before": 323,
+      "rows_after": 320,
+      "created_at": "2026-11-29T07:16:49.251864"
+    }
+  ],
+  "hypotheses": [
+    {
+      "title": "Test Prep Impact on Math Score",
+      "research_question": "Does completing test prep affect math scores?",
+      "null_hypothesis": "Mean math_score is equal across test_prep groups.",
+      "alternative_hypothesis": "Mean math_score differs across test_prep groups.",
+      "suggested_test": "independent_t",
+      "status": "tested",
+      "limitations": "Observational data."
+    }
+  ],
+  "hypothesis_tests": [
+    {
+      "test_name": "Independent Samples t-Test",
+      "variables": {
+        "independent": "test_prep",
+        "dependent": "math_score"
+      },
+      "test_statistic": 6.059458,
+      "p_value": 0.0,
+      "significance_level": 0.05,
+      "effect_size": {
+        "metric": "Cohen's d",
+        "value": 0.683964
+      },
+      "decision": "Reject H0",
+      "statistical_conclusion": "At the selected 5.0% significance level (p = 3.85928e-09 < 0.05), the result provides sufficient statistical evidence to reject the null hypothesis.",
+      "ai_interpretation": null
+    }
+  ],
+  "ml_models": [
+    {
+      "algorithm": "Ridge Regression",
+      "problem_type": "regression",
+      "target_column": "math_score",
+      "training_duration_sec": 0.142,
+      "metrics": {
+        "mae": 4.4337,
+        "mse": 38.108,
+        "rmse": 6.1732,
+        "r2": 0.6762,
+        "adjusted_r2": 0.66
+      },
+      "cv_metrics": {
+        "metric": "r2",
+        "folds": 5,
+        "mean": 0.5324,
+        "std": 0.0373
+      },
+      "feature_importance": [
+        {
+          "feature": "study_hours_per_week",
+          "permutation_importance": 1.02131,
+          "permutation_std": 0.10257,
+          "model_importance": 6.37149
+        },
+        {
+          "feature": "test_prep",
+          "permutation_importance": 0.19855,
+          "permutation_std": 0.06465,
+          "model_importance": 6.10012
+        },
+        {
+          "feature": "attendance_pct",
+          "permutation_importance": 0.01371,
+          "permutation_std": 0.01844,
+          "model_importance": 2.04377
+        }
+      ],
+      "ai_interpretation": null
+    },
+    {
+      "algorithm": "Linear Regression",
+      "problem_type": "regression",
+      "target_column": "math_score",
+      "training_duration_sec": 0.173,
+      "metrics": {
+        "mae": 4.4255,
+        "mse": 38.0284,
+        "rmse": 6.1667,
+        "r2": 0.6769,
+        "adjusted_r2": 0.6608
+      },
+      "cv_metrics": {
+        "metric": "r2",
+        "folds": 5,
+        "mean": 0.5322,
+        "std": 0.0369
+      },
+      "feature_importance": [
+        {
+          "feature": "study_hours_per_week",
+          "permutation_importance": 1.02512,
+          "permutation_std": 0.10296,
+          "model_importance": 6.39795
+        },
+        {
+          "feature": "test_prep",
+          "permutation_importance": 0.19996,
+          "permutation_std": 0.06532,
+          "model_importance": 6.15208
+        },
+        {
+          "feature": "attendance_pct",
+          "permutation_importance": 0.01401,
+          "permutation_std": 0.01854,
+          "model_importance": 2.0525
+        }
+      ],
+      "ai_interpretation": null
+    },
+    {
+      "algorithm": "Random Forest Classifier",
+      "problem_type": "classification",
+      "target_column": "passed_exam",
+      "training_duration_sec": 1.091,
+      "metrics": {
+        "accuracy": 0.7656,
+        "precision": 0.881,
+        "recall": 0.7872,
+        "f1_score": 0.8315,
+        "roc_auc": 0.8317
+      },
+      "cv_metrics": {
+        "metric": "accuracy",
+        "folds": 5,
+        "mean": 0.8124,
+        "std": 0.0593
+      },
+      "feature_importance": [
+        {
+          "feature": "study_hours_per_week",
+          "permutation_importance": 0.16562,
+          "permutation_std": 0.05285,
+          "model_importance": 0.56702
+        },
+        {
+          "feature": "attendance_pct",
+          "permutation_importance": 0.0125,
+          "permutation_std": 0.03337,
+          "model_importance": 0.36487
+        },
+        {
+          "feature": "test_prep",
+          "permutation_importance": 0.00937,
+          "permutation_std": 0.01875,
+          "model_importance": 0.06811
+        }
+      ],
+      "ai_interpretation": null
+    }
+  ]
+}
