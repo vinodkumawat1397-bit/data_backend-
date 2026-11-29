@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: scipulse-backend
+    env: python
+    region: singapore
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: DATABASE_URL
+        value: sqlite:///./scipulse.db
+      - key: MAX_UPLOAD_SIZE_MB
+        value: "50"
+      - key: DEBUG
+        value: "false"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: "https://scipulse.netlify.app,http://localhost:5173"
+      - key: RENDER
+        value: "true"
+    disk:
+      name: scipulse-storage
+      mountPath: /opt/render/project/src/storage
+      sizeGB: 1
