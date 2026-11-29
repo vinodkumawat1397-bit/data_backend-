@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Analysis Report — Student Performance Dataset</title>
+<style>
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 1080px; margin: 40px auto; padding: 0 24px; color: #0f172a; line-height: 1.6; }
+h1 { color: #1e1b4b; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px; }
+h2 { color: #312e81; margin-top: 32px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 20px 0; }
+.kpi { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 13px; }
+th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
+th { background: #0f172a; color: #fff; }
+</style></head><body>
+<h1>Analysis Report — Student Performance Dataset</h1>
+<p><strong>Dataset:</strong> Student Performance Dataset | <strong>Generated:</strong> 2026-11-29T07:16:51.753116+00:00</p>
+<div class="kpi-grid">
+  <div class="kpi"><strong>Rows</strong><br>320</div>
+  <div class="kpi"><strong>Columns</strong><br>11</div>
+  <div class="kpi"><strong>Missing Cells</strong><br>0</div>
+  <div class="kpi"><strong>Duplicates</strong><br>0</div>
+</div>
+<h2>Descriptive Statistics (Numerical)</h2>
+<table><thead><tr><th>Column</th><th>Count</th><th>Mean</th><th>Median</th><th>Std</th><th>Skewness</th></tr></thead><tbody><tr><td>study_hours_per_week</td><td>320</td><td>13.916875</td><td>13.8</td><td>4.218339</td><td>0.263651</td></tr><tr><td>attendance_pct</td><td>320</td><td>83.5175</td><td>84.3</td><td>9.570141</td><td>-0.285239</td></tr><tr><td>sleep_hours</td><td>320</td><td>6.957188</td><td>7.0</td><td>1.100931</td><td>-0.174906</td></tr><tr><td>practice_tests_taken</td><td>320</td><td>3.496875</td><td>4.0</td><td>2.254912</td><td>0.013194</td></tr><tr><td>math_score</td><td>320</td><td>81.817188</td><td>81.3</td><td>9.939998</td><td>-0.049795</td></tr><tr><td>reading_score</td><td>320</td><td>84.463125</td><td>84.8</td><td>8.46458</td><td>-0.094092</td></tr></tbody></table>
+<h2>Hypothesis Testing Results</h2>
+<table><thead><tr><th>Test</th><th>Statistic</th><th>p-value</th><th>Decision</th><th>Conclusion</th></tr></thead><tbody><tr><td>Independent Samples t-Test</td><td>6.059458</td><td>0.0</td><td>Reject H0</td><td>At the selected 5.0% significance level (p = 3.85928e-09 &lt; 0.05), the result provides sufficient statistical evidence to reject the null hypothesis.</td></tr></tbody></table>
+<h2>Machine Learning Models</h2>
+<table><thead><tr><th>Algorithm</th><th>Problem</th><th>Target</th><th>Metrics</th></tr></thead><tbody><tr><td>Ridge Regression</td><td>regression</td><td>math_score</td><td>{&quot;mae&quot;: 4.4337, &quot;mse&quot;: 38.108, &quot;rmse&quot;: 6.1732, &quot;r2&quot;: 0.6762, &quot;adjusted_r2&quot;: 0.66}</td></tr><tr><td>Linear Regression</td><td>regression</td><td>math_score</td><td>{&quot;mae&quot;: 4.4255, &quot;mse&quot;: 38.0284, &quot;rmse&quot;: 6.1667, &quot;r2&quot;: 0.6769, &quot;adjusted_r2&quot;: 0.6608}</td></tr><tr><td>Random Forest Classifier</td><td>classification</td><td>passed_exam</td><td>{&quot;accuracy&quot;: 0.7656, &quot;precision&quot;: 0.881, &quot;recall&quot;: 0.7872, &quot;f1_score&quot;: 0.8315, &quot;roc_auc&quot;: 0.8317}</td></tr></tbody></table>
+</body></html>
